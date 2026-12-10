@@ -39,6 +39,15 @@ Hi! I'm Charan Reddy, a Third-year B.E-CSE Student passionate about technology a
 - **GitHub:** [Charanreddy9764](https://github.com/Charanreddy9764)
 
 ---
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=Charanreddy9764&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Charanreddy9764&layout=compact&theme=tokyonight" />
+</p>
 
 <p align="center">
   ⭐ Thanks for visiting my profile! Keep Learning, Keep Growing.
