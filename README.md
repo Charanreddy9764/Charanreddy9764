@@ -1,19 +1,46 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/Charanreddy9764/Charanreddy9764/refs/heads/main/assests/charan-hero.svg" alt="Charan Reddy" width="100%">
 </p>
-## Hi there 👋
+## 👨‍💻 About Me
 
-<!--
-**Charanreddy9764/Charanreddy9764** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi! I'm Charan Reddy, a Third-year B.E-CSE Student passionate about technology and programming.
 
-Here are some ideas to get you started:
+- 🎓 Third-year B.E-CSE Student
+- 🐍 Interested in Python programming
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 🌐 Interested in Web Development
+- 📚 Always learning new technologies
+- 🚀 Working towards building my first real-world projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 My Goals
+
+- Improve my Python skills.
+- Learn AI and Machine Learning.
+- Develop practical projects.
+- Explore open-source contributions.
+## 🛠️ Skills & Technologies
+
+- **Programming:** Python
+- **Areas of Interest:** Artificial Intelligence, Machine Learning
+- **Web Development:** Currently Learning
+
+## 📈 Current Focus
+
+- Practising Python every day.
+- Improving problem-solving skills.
+- Learning web development.
+- Exploring AI and Machine Learning.
+## 🚀 Projects
+
+- 🔨 Currently learning and working towards building my first Python project.
+- 💡 More projects coming soon!
+## 🤝 Connect With Me
+
+- **GitHub:** [Charanreddy9764](https://github.com/Charanreddy9764)
+
+---
+
+<p align="center">
+  ⭐ Thanks for visiting my profile! Keep Learning, Keep Growing.
+</p>
+
