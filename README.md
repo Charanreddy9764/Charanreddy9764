@@ -30,10 +30,15 @@ Hi! I'm Charan Reddy, a Third-year B.E-CSE Student passionate about technology a
 - Improving problem-solving skills.
 - Learning web development.
 - Exploring AI and Machine Learning.
-## 🚀 Projects
+🚀 Projects
 
-- 🔨 Currently learning and working towards building my first Python project.
-- 💡 More projects coming soon!
+🎓 Student Marks Calculator
+
+A beginner-friendly Python project that calculates student total marks, percentage, pass/fail status, and grades.
+
+- Technology: Python
+- Repository: "View Project" (https://github.com/Charanreddy9764/Student-Marks-Calculator)
+- Features: Marks calculation, percentage calculation, and grade assignment.
 ## 🤝 Connect With Me
 
 - **GitHub:** [Charanreddy9764](https://github.com/Charanreddy9764)
