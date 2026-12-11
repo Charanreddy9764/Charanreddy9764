@@ -72,6 +72,8 @@ A beginner-friendly Python project that calculates student total marks, percenta
   <img src="https://ghchart.rshah.org/2563eb/Charanreddy9764" alt="GitHub Contribution Heatmap" width="100%">
 </p>
 <p align="center">
-  ⭐ Thanks for visiting my profile! Keep Learning, Keep Growing.
+  <img src="https://raw.githubusercontent.com/Charanreddy9764/Charanreddy9764/refs/heads/main/assets/charan-footer.svg"
+       alt="Thanks for visiting"
+       width="100%">
 </p>
 
