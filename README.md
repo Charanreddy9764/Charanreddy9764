@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Charanreddy9764/Charanreddy9764/refs/heads/main/assests/charan-hero.svg" alt="Charan Reddy" width="100%">
+  <img src="https://raw.githubusercontent.com/Charanreddy9764/Charanreddy9764/refs/heads/main/assets/charan-hero.svg"
+       alt="Charan Reddy"
+       width="100%">
 </p>
 ## 👨‍💻 About Me
 
