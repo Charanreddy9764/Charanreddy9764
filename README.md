@@ -48,6 +48,7 @@ A beginner-friendly Python project that calculates student total marks, percenta
 ## 🤝 Connect With Me
 
 - **GitHub:** [Charanreddy9764](https://github.com/Charanreddy9764)
+- 💼 LinkedIn: "Connect with me" (https://www.linkedin.com/in/sri-charan-kumar-reddy-sathi)
 
 ---
 ## 📊 GitHub Statistics
