@@ -65,6 +65,12 @@ A beginner-friendly Python project that calculates student total marks, percenta
   <img src="https://streak-stats.demolab.com/?user=Charanreddy9764&theme=tokyonight" alt="GitHub Streak" />
 </p>
 <p align="center">
+<h2 align="center">📊 GitHub Contribution Heatmap</h2>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/2563eb/Charanreddy9764" alt="GitHub Contribution Heatmap" width="100%">
+</p>
+<p align="center">
   ⭐ Thanks for visiting my profile! Keep Learning, Keep Growing.
 </p>
 
