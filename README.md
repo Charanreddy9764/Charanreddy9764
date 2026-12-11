@@ -42,11 +42,12 @@ A beginner-friendly Python project that calculates student total marks, percenta
 - Repository: "View Project" (https://github.com/Charanreddy9764/Student-Marks-Calculator)
 - Features: Marks calculation, percentage calculation, and grade assignment.
 
-🏆 Achievements & Certifications
-  - 📊 Data Analytics Training Certificate
+## 🏆 Achievements & Certifications
+
+- 📊 **Data Analytics Training Certificate**
   - Organization: ThinkDesk Technologies
   - Duration: July – September 2026
-  - 📄 [View My Data Analytics Certificate](certificates/data-analytics-certificate.pdf.jpeg)
+  - [View Certificate](data-analytics-certificates.pdf.jpeg)
 ## 🤝 Connect With Me
 
 - **GitHub:** [Charanreddy9764](https://github.com/Charanreddy9764)
